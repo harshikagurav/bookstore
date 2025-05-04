@@ -22,8 +22,8 @@
                     <h5 class="card-title text-truncate" th:text="${search.title}">Book Title</h5>
                     <p class="card-text" th:text="${search.author}">Author Name</p>
                     <div class="fs-5 mb-3">
-                        <span style="text-decoration: line-through" th:text="'RM ' + ${#numbers.formatDecimal(search.retailPrice, 0, 'COMMA', 2, 'POINT')}">$45.00</span>
-                        <span th:text="'RM ' + ${#numbers.formatDecimal(search.listPrice, 0, 'COMMA', 2, 'POINT')}"></span>
+                        <span style="text-decoration: line-through" th:text="'INR ' + ${#numbers.formatDecimal(search.retailPrice, 0, 'COMMA', 2, 'POINT')}">$45.00</span>
+                        <span th:text="'INR ' + ${#numbers.formatDecimal(search.listPrice, 0, 'COMMA', 2, 'POINT')}"></span>
                     </div>
                     <a th:href="@{/product/{id}(id=${search.id})}" class="btn btn-primary mt-auto">More Info</a>
                 </div>

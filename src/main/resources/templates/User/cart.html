@@ -121,7 +121,7 @@
                     </div>
                 </div>
             </td>
-            <td data-th="Price" th:text="'RM ' + ${#numbers.formatDecimal(carts.product.listPrice, 0, 'COMMA', 2, 'POINT')}"></td>
+            <td data-th="Price" th:text="'INR ' + ${#numbers.formatDecimal(carts.product.listPrice, 0, 'COMMA', 2, 'POINT')}"></td>
             <td data-th="Quantity" class="text-center">
                 <a th:href="@{/updateQuantity/{id}/{action}(id=${carts.id},action='decrease')}">
                     <i class="fa fa-minus"></i>
@@ -131,7 +131,7 @@
                     <i class="fa fa-plus"></i>
                 </a>
             </td>
-            <td data-th="Subtotal" class="text-center" th:text="'RM ' + ${#numbers.formatDecimal(carts.price, 0, 'COMMA', 2, 'POINT')}"></td>
+            <td data-th="Subtotal" class="text-center" th:text="'INR ' + ${#numbers.formatDecimal(carts.price, 0, 'COMMA', 2, 'POINT')}"></td>
             <td class="actions" data-th="">
                 <a th:href="@{/deleteCart/{id}(id=${carts.id})}" class="btn btn-danger btn-sm"><i class="fa fa-trash-o"></i></a>
             </td>
@@ -141,7 +141,7 @@
         <tr>
             <td><a href="/" class="btn btn-continue-shopping">Continue Shopping</a></td>
             <td colspan="2" class="hidden-xs"></td>
-            <td class="hidden-xs text-center"><strong>Total RM <span th:text="${#numbers.formatDecimal(total, 0, 'COMMA', 2, 'POINT')}"></span></strong></td>
+            <td class="hidden-xs text-center"><strong>Total INR <span th:text="${#numbers.formatDecimal(total, 0, 'COMMA', 2, 'POINT')}"></span></strong></td>
             <td>
                 <button id="checkoutButton" class="btn btn-checkout btn-block">Checkout</button>
             </td>
